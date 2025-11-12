@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kenzra | Elegant Handmade Rugs</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Poppins", Arial, sans-serif;
+      background-color: #f8f6f3;
+      color: #333;
+    }
+    header {
+      text-align: center;
+      padding: 40px 20px 10px;
+    }
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.4rem;
+      letter-spacing: 1.5px;
+      margin-bottom: 8px;
+      color: #3e3e3e;
+    }
+    header p {
+      color: #777;
+      margin-top: 0;
+      font-size: 1rem;
+    }
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+      padding: 30px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .product {
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .product:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.12);
+    }
+    .product img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+    }
+    .info { padding: 15px 18px 20px; }
+    .info h3 { font-size: 1.1rem; margin: 0 0 8px; }
+    .price { color: #a67b5b; font-weight: bold; margin-bottom: 8px; font-size: 1rem; }
+    .desc { font-size: 0.9rem; color: #555; line-height: 1.5; }
+    footer {
+      text-align: center;
+      padding: 40px 10px;
+      color: #888;
+      font-size: 0.9rem;
+      border-top: 1px solid #ddd;
+      background-color: #f5f5f5;
+      margin-top: 40px;
+    }
+    footer a { color: #a67b5b; text-decoration: none; font-weight: bold; }
+    @media (max-width: 600px) {
+      .container { padding: 15px; }
+      header h1 { font-size: 1.9rem; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <h1>Kenzra</h1>
+  <p>Elegant handmade rugs that add warmth and style to your home.</p>
+</header>
+<main class="container">
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1616628182509-9c70d34b93cb" alt="Persian Rug">
+    <div class="info">
+      <h3>Vintage Persian Rug</h3>
+      <div class="price">$299</div>
+      <p class="desc">A handwoven Persian-style rug crafted from natural wool. Timeless and luxurious.</p>
+    </div>
+  </div>
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1602526218233-8d3e5a1a680a" alt="Boho Rug">
+    <div class="info">
+      <h3>Bohemian Area Rug</h3>
+      <div class="price">$159</div>
+      <p class="desc">Soft-textured boho rug with rich color patterns. Perfect for living rooms and studios.</p>
+    </div>
+  </div>
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1621354600497-9cce5c6cf27d" alt="Jute Rug">
+    <div class="info">
+      <h3>Natural Jute Rug</h3>
+      <div class="price">$129</div>
+      <p class="desc">Eco-friendly jute rug with a minimalist aesthetic. Durable and sustainable.</p>
+    </div>
+  </div>
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1631549916761-33c4e46c82fc" alt="Modern Rug">
+    <div class="info">
+      <h3>Modern Abstract Rug</h3>
+      <div class="price">$199</div>
+      <p class="desc">Contemporary abstract rug with subtle tones to complement any interior design.</p>
+    </div>
+  </div>
+</main>
+<footer>
+  © 2025 Kenzra · All Rights Reserved<br />
+  Contact: <a href="mailto:m1175284704@gmail.com">m1175284704@gmail.com</a>
+</footer>
+</body>
+</html>
